@@ -19,4 +19,4 @@ Moving from Quip? The [Quip import tool](https://jot.so/quip-import) can bring o
 
 - Get help in the [Help Center](https://jot.so/help) or email [support@jot.so](mailto:support@jot.so).
 - Follow [@jot_so on X](https://x.com/jot_so) or download official artwork from the [brand kit](https://jot.so/brandkit).
-- To report a vulnerability privately, see our [security policy](../SECURITY.md).
+- To report a vulnerability privately, see our [security policy](https://github.com/jot-suite/.github/blob/main/SECURITY.md).
