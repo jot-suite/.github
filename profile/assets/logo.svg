@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"><defs>
+<radialGradient id="m" cx=".15" cy=".18" r=".8"><stop stop-color="#9fe0c4"/><stop offset="1" stop-color="#9fe0c4" stop-opacity="0"/></radialGradient>
+<radialGradient id="l" cx=".92" cy=".12" r=".75"><stop stop-color="#b3aef0"/><stop offset="1" stop-color="#b3aef0" stop-opacity="0"/></radialGradient>
+<radialGradient id="p" cx=".72" cy="1" r=".72"><stop stop-color="#f6ad8b"/><stop offset="1" stop-color="#f6ad8b" stop-opacity="0"/></radialGradient>
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="32" height="32" rx="7" fill="#eef0f7"/>
+<rect x="0" y="0" width="32" height="32" rx="7" fill="url(#m)"/>
+<rect x="0" y="0" width="32" height="32" rx="7" fill="url(#l)"/>
+<rect x="0" y="0" width="32" height="32" rx="7" fill="url(#p)"/>
+<rect x="0" y="0" width="32" height="32" rx="7" fill="url(#g)"/><g transform="translate(16 16.2) scale(0.07117) translate(-250.5 -249.55)"><path d="M259.687 206.044V404.099C302.276 404.099 332.735 387.03 351.964 365.684C371.182 344.35 380.399 318.752 382.995 301.672L383 301.641V95C338.444 95 307.571 113.504 288.628 136.646C269.696 159.772 261.464 187.516 259.689 206.024L259.687 206.044Z" fill="#007d97"/><circle cx="179.248" cy="339.992" r="61.2481" fill="#062C5B"/></g></svg>
